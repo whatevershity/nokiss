@@ -1,9 +1,10 @@
-# Nie cmokać na psa — wersja kodowa
+# Nie cmokać na psa!
 
-Otwórz plik `index.html` w przeglądarce, aby zobaczyć stronę.
+Strona statyczna, bez budowania – gotowa do Vercela (Framework: Other, bez komendy build, katalog: główny).
 
-Pliki:
+- `index.html` – wersja polska
+- `en/index.html` – wersja angielska
+- `img/` – zdjęcia, nazwy według wzoru `nokiss-[sekcja]-[imię psa]-[co widać].webp`
+- `robocze/` – pliki robocze, zrzuty i stara wersja (nie trafiają na stronę)
 
-- `index.html` — treść i struktura strony,
-- `styles.css` — wygląd desktopu, tabletu i telefonu,
-- pliki PNG — zdjęcia wykorzystane w projekcie.
+Źródło projektu: płótno Claude Design „Nie cmokać na psa – strona”. Ta wersja jest z niego wyeksportowana.
